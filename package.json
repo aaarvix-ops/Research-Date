@@ -1,0 +1,8 @@
+{
+  "name": "chaya-conversations",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Oru Chaya? research and product validation portal",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

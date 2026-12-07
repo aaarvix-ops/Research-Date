@@ -1,0 +1,16 @@
+# Local Wrangler credentials and caches
+.config/
+.wrangler/
+.npm-cache/
+node_modules/
+
+# Participant data and environment secrets
+data/
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Local diagnostics
+*.log
+functions/
